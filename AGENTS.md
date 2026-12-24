@@ -27,3 +27,14 @@ As mensagens de commit devem seguir o padrão [Conventional Commits](https://www
 - `refactor:` reorganização de código, sem nova funcionalidade nem correção
 - `test:` testes
 - `chore:` manutenção, dependências e configuração
+
+## Fluxo de trabalho (GitHub Flow)
+
+1. Criar uma branch nova a partir da `main` atualizada.
+2. Fazer as alterações, commitar e abrir um Pull Request.
+3. O merge é feito pelo responsável pelo repositório.
+4. Depois de confirmado o merge, apagar a branch local e a remota.
+
+## Memória do projeto
+
+Quando o usuário pedir para "salvar na memória", registrar a informação neste arquivo (`AGENTS.md`), fora dos blocos gerados pelo Next.js.
