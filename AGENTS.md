@@ -33,6 +33,8 @@ As mensagens de commit devem seguir o padrão [Conventional Commits](https://www
 - `npm run format`: formata os arquivos com o Prettier (`npm run format:check` só verifica)
 - `npm run lint`: verifica o código com o ESLint
 
+O hook de pre-commit (Husky + lint-staged) roda `eslint --fix` e `prettier --write` nos arquivos em stage. O que tem correção automática entra corrigido no commit; erros restantes do ESLint ou de sintaxe bloqueiam o commit (avisos não bloqueiam, como no `npm run lint`). A configuração fica em `.husky/pre-commit` e na chave `lint-staged` do `package.json`.
+
 ## Fluxo de trabalho (GitHub Flow)
 
 1. Criar uma branch nova a partir da `main` atualizada.
