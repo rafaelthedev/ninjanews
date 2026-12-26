@@ -28,6 +28,11 @@ As mensagens de commit devem seguir o padrão [Conventional Commits](https://www
 - `test:` testes
 - `chore:` manutenção, dependências e configuração
 
+## Verificações antes do commit
+
+- `npm run format`: formata os arquivos com o Prettier (`npm run format:check` só verifica)
+- `npm run lint`: verifica o código com o ESLint
+
 ## Fluxo de trabalho (GitHub Flow)
 
 1. Criar uma branch nova a partir da `main` atualizada.
